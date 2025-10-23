@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meal Finder</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/yourkit.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Sidebar -->
+  <div id="sidebar" class="sidebar">
+    <span class="close-btn" onclick="toggleSidebar()">&times;</span>
+    <ul id="category-list"></ul>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="menu-btn" onclick="toggleSidebar()">☰</div>
+    <h1>🍴 Meal Finder</h1>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="search-container">
+      <input type="text" id="search-input" placeholder="Search recipes here ..." />
+      <button onclick="searchMeal()">🔍</button>
+    </div>
+    <h2>What are your favorite cuisines?</h2>
+    <p>Personalize your experience</p>
+  </section>
+
+  <!-- Categories -->
+  <section>
+    <h2 class="section-title">Categories</h2>
+    <div id="categories" class="card-container"></div>
+  </section>
+
+  <section id="categories" class="categories-section">
+  
+  <div id="categories-container" class="categories-container"></div>
+</section>
+
+<div id="categories"></div>
+
+<section id="category-details" style="display:none;">
+  <div id="category-description"></div>
+  <h2>Meals</h2>
+  <div id="meals"></div>
+</section>
+
+<div id="meal-details"></div>
+
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
